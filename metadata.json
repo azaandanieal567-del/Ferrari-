@@ -1,0 +1,6 @@
+{
+  "name": "LEONARDO X - Luxury Automotive Showcase",
+  "description": "A premium, modern automotive landing page featuring full-bleed cinematic car showcase, bespoke hypercar specifications, interactive configurator, and refined Italian craftsmanship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
